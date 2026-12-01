@@ -1,6 +1,6 @@
 package com.javamethods;
 import java.util.Scanner;
-
+//3)with return type & without parameters
 public class empsalary {
 	Scanner sc = new Scanner(System.in);
 
@@ -15,6 +15,7 @@ public class empsalary {
 		double totalsalary=ba+re+sl;
 		System.out.println("total salary:"+totalsalary);
 	}
+	
 	double basic() {
 		System.out.println("enter basic salary:");
 		double ba=sc.nextDouble();

@@ -1,7 +1,7 @@
 package com.javamethods;
 
 import java.util.Scanner;
-
+//2)without return type & with parameters 
 public class student {
 	static void stufullname(String fname,String lname){
 		System.out.println("student fullname:"+fname +""+ lname);

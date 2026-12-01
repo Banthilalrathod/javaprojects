@@ -2,34 +2,35 @@ package com.javamethods;
 import java.util.Scanner;
 //with return type &without parameters
 public class salaryinfo {
+	
+	Scanner sc =new Scanner(System.in);
+
 	double basicsalary() {
 		System.out.println("basic salary is");
-		
-		return 100.0;
-		}
+		double bs = sc.nextDouble();
+		return bs;
+	}
 	double rent() {
 		System.out.println("rent is ");
-		return 100;
+		double re = sc.nextDouble();
+		return re;
 	}
 	
-	
-
 	public static void main(String[] args) {
 		System.out.println("main method started");
-		
+
 		salaryinfo si=new salaryinfo ();
-		
-		Scanner sc =new Scanner(System.in);
-		
-		System.out.println("enter basic salary:");
-		double bs = sc.nextDouble();
-		System.out.println("enter rent:");
-		double re = sc.nextDouble();
+
+		double bs = si.basicsalary();
+
+		double re = si.rent();
+
+
 		double totalsalary=bs+re;
 		System.out.println("total salary is :"+totalsalary);
 
 		System.out.println("main method ended");	
-		
+
 	}
 
 }
