@@ -14,10 +14,11 @@ public class Student3 {
 	}
 	
 	public static void main(String[] args) {
+		
 		Student3 s1 = new Student3(101,"Banthi",22);
 		Student3 s2 = new Student3(102,"dheeraj",22);
-		System.out.println("STudent details");
 		
+		System.out.println("STudent details");
 		System.out.println(s1.id);
 		System.out.println(s1.name);
 		System.out.println(s1.age);

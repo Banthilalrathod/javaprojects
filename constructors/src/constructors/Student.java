@@ -1,5 +1,5 @@
 package constructors;
-
+//1)Encapsulation 
 public class Student {
 	int stu_id;
 	String stu_name;
