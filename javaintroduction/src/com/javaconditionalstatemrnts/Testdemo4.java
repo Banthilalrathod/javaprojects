@@ -22,8 +22,7 @@ public class Testdemo4 {
 		float cgpa = sc.nextFloat();
 		 if (cgpa <70.0) {
 			 System.out.println("you are rejected");
-			
-			
+			 
 		}
 		 else  {
 			 System.out.println("eligible for further process");
@@ -32,16 +31,10 @@ public class Testdemo4 {
 		 System.out.println("do you know java  ");
 		 boolean java  = sc.nextBoolean();
 		 if ( java =true ) {
-			 
-			 
-		 }
-		
-		
-		
-		
+			 		 
+		 }	
+		 
 	}
-
-
 	
-
 }
+
